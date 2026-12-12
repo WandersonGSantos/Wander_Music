@@ -39,6 +39,6 @@ six==1.17.0
 SQLAlchemy==2.1.10
 tornado==6.6.2
 traitlets==5.16.1
-virtualenv==21.17.3
+virtualenv==21.17.4
 wcwidth==0.9.6
 Werkzeug==3.1.9
